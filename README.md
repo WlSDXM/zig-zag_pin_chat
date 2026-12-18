@@ -2,9 +2,14 @@
 
 Pin your DM and boat party chat boxes in place on [zig\~zag](https://www.zig-zag.fm), so they stay put while you explore the map.
 
-##Screenshots
-<img width="392" height="57" alt="Screenshot 2026-12-19 023803" src="https://github.com/user-attachments/assets/2118385a-0388-4591-b651-48c21d1d481b" />
-<img width="410" height="62" alt="Screenshot 2026-12-19 023755" src="https://github.com/user-attachments/assets/53edea8e-c7ec-4870-85d6-e7b4d7798e86" />
+## Screenshots
+<img width="392" height="57" alt="Chat box, not pinned" src="https://github.com/user-attachments/assets/2118385a-0388-4591-b651-48c21d1d481b" />
+
+*Not pinned: faint 📌*
+
+<img width="410" height="62" alt="Chat box, pinned" src="https://github.com/user-attachments/assets/53edea8e-c7ec-4870-85d6-e7b4d7798e86" />
+
+*Pinned: full-colour 📌*
 
 
 ## How it works
